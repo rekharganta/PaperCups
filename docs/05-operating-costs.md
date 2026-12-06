@@ -70,6 +70,50 @@ Other things that move the result most:
 | Rent $15/sq ft instead of $20 | +$25k |
 | Mix: +10 points of revenue from printed cups instead of stock cups | about +$10–15k (lower material use, fewer machine hours) |
 
+## Scenario: operating costs of about $100k a year
+
+This scenario caps **operating costs** (overhead outside the factory floor: owner salary, insurance, marketing, professional fees, admin) at **$100,000 a year**. Factory costs stay as in the base case, with rent counted as a factory cost.
+
+### $100k operating cost budget
+
+| Item | Base case | $100k scenario | Change |
+|------|----------:|---------------:|-------:|
+| Owner / GM salary incl. payroll tax | $75,000 | $48,000 | –$27,000 |
+| Insurance | $20,000 | $14,000 | –$6,000 |
+| Marketing | $24,000 | $18,000 | –$6,000 |
+| Accounting, legal, certifications | $15,000 | $10,000 | –$5,000 |
+| Admin, software, phones | $14,000 | $10,000 | –$4,000 |
+| **Total operating costs** | **$148,000** | **$100,000** | **–$48,000** |
+
+### P&L at $800k with $100k operating costs
+
+| Line | Amount | % of sales |
+|------|-------:|-----------:|
+| Revenue | $800,000 | 100% |
+| Variable costs (materials $216k, freight $28k, fees $8k) | $252,000 | 31.5% |
+| **Contribution** | **$548,000** | **68.5%** |
+| Factory fixed costs (production wages $244k, rent $100k, utilities $20k, maintenance $16k) | $380,000 | 47.5% |
+| **Gross profit** | **$168,000** | **21.0%** |
+| Operating costs | $100,000 | 12.5% |
+| **EBITDA** | **$68,000** | **8.5%** |
+| Equipment loan payment | $58,000 | |
+| **Cash after debt service** | **$10,000** | 1.3% |
+
+### Break-even and sensitivity
+
+| | Base case ($148k operating costs) | $100k operating costs |
+|---|---:|---:|
+| Break-even sales (before loan payments) | ~$771k | **~$701k** |
+| Cash break-even (after loan payments) | ~$855k | **~$785k** |
+| EBITDA at $600k | –$117k | –$69k |
+| EBITDA at $800k | $20k | **$68k** |
+| EBITDA at $1.0M | $157k | $205k |
+| Cash after debt at $1.0M | $99k | $147k |
+
+**What this means:** cutting operating costs to $100k makes $800k a small cash profit instead of a loss, but the margin is still thin (about $10k after loan payments). The cut comes mostly from a lower owner salary ($45k), so it works best if the owner can live on less in years 1–2. Factory costs, especially production wages and rent, are still the biggest lever.
+
+If "$100k" means **$100k a month** ($1.2M a year) of total costs, the plant would lose about **$400k a year** at $800k of sales; it would need about **$1.75M** of sales to break even if all $1.2M were fixed costs.
+
 ## Main cost drivers to manage
 
 1. **Price and product mix.** Printed and double-wall cups carry most of the margin. Plain stock cups only fill machine time.
